@@ -4,7 +4,12 @@ They are scriptable objects - which means a whole bunch of things, but most impo
 
 If you want to change the name of a particular item in the game, or change the image it displays, or its description you must find it inside this folder, and then click on the item's asset, and the inspector window will change to display the item's properties. Any time you are editing a spefic asset, you should be editing it from inside the inspector. 
 
+Scriptable objects are referenced in the scene by gameobjects, but remain outside the scene themselves. This means that if you change the details of an item - for example 'Tin of Beans' - the change will apply to all the "Tin of Beans" in the game. 
 
+This is good, because for example, if you want to change the GUI inventory image which displays for a tin of beans, you can just change the picture in the asset and it will just work. 
+ 
+
+For some more specific info on how scriptable objects work and how they are made check these tutorials.
 
 https://unity3d.com/learn/tutorials/topics/scripting/overthrowing-monobehaviour-tyranny-glorious-scriptableobject
 https://unity3d.com/learn/tutorials/modules/beginner/live-training-archive/scriptable-objects 
