@@ -8,6 +8,9 @@ Scriptable objects are referenced in the scene by gameobjects, but remain outsid
 
 This is good, because for example, if you want to change the GUI inventory image which displays for a tin of beans, you can just change the picture in the asset and it will just work. 
  
+Lastly you can create new assets and add new items to the game by right clicking in the project window, opening the create submenu and then the assets submenu, then clicking what you want. You can create a weapon, equipment, food and tools at the moment, but will probably add more types of items as we go on. 
+
+One small note, do not add a generic item - that asset dosnt make sence - all items must have a type. if you want to add an item which dosnt fit into the current types, we need to create another inherreted script for that item. just message me or whatever.
 
 For some more specific info on how scriptable objects work and how they are made check these tutorials.
 
