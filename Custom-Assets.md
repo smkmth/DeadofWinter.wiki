@@ -11,5 +11,5 @@ This is good, because for example, if you want to change the GUI inventory image
 
 For some more specific info on how scriptable objects work and how they are made check these tutorials.
 
-https://unity3d.com/learn/tutorials/topics/scripting/overthrowing-monobehaviour-tyranny-glorious-scriptableobject
+https://unity3d.com/learn/tutorials/topics/scripting/overthrowing-monobehaviour-tyranny-glorious-scriptableobject  
 https://unity3d.com/learn/tutorials/modules/beginner/live-training-archive/scriptable-objects 
