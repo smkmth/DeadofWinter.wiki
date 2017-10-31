@@ -1,0 +1,1 @@
+The folder labled custom assets contains anything that would be considered data - so thats items, characters, lists and to be implemented players. 
